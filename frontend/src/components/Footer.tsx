@@ -129,9 +129,9 @@ const Footer: React.FC = () => {
           </div>
 
           <div className="flex items-center space-x-6 text-xs text-gray-500">
-            <span>© 2024 Shazam Clone</span>
+            <span>© 2025 Shazam Clone</span>
             <span>•</span>
-            <span>Educational Project</span>
+            <span>Alexander Ceule</span>
             <span>•</span>
             <motion.div
               className="flex items-center space-x-1"
