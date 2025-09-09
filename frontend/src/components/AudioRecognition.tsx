@@ -191,14 +191,17 @@ const AudioRecognition: React.FC = () => {
           >
             {/* File Dropzone */}
             <motion.div
-              {...getRootProps()}
-              className={`card cursor-pointer transition-all duration-300 border-2 border-dashed ${
-                isDragActive
-                  ? 'border-primary-400 bg-primary-500/10 scale-105'
-                  : 'border-gray-600 hover:border-primary-500 hover:bg-white/5'
-              }`}
+              className="relative"
               whileHover={{ scale: isDragActive ? 1.05 : 1.02 }}
             >
+              <div
+                {...getRootProps()}
+                className={`card cursor-pointer transition-all duration-300 border-2 border-dashed ${
+                  isDragActive
+                    ? 'border-primary-400 bg-primary-500/10 scale-105'
+                    : 'border-gray-600 hover:border-primary-500 hover:bg-white/5'
+                }`}
+              >
               <input {...getInputProps()} />
               <div className="text-center py-12">
                 <motion.div
@@ -218,6 +221,7 @@ const AudioRecognition: React.FC = () => {
                 <p className="text-sm text-gray-500">
                   Supports MP3, WAV, FLAC, OGG (max 30MB)
                 </p>
+              </div>
               </div>
             </motion.div>
 

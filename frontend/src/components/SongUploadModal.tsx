@@ -198,14 +198,17 @@ const SongUploadModal: React.FC<SongUploadModalProps> = ({ isOpen, onClose, onSu
                 
                 {!audioFile ? (
                   <motion.div
-                    {...getRootProps()}
-                    className={`border-2 border-dashed rounded-xl p-8 text-center cursor-pointer transition-all duration-300 ${
-                      isDragActive
-                        ? 'border-primary-400 bg-primary-500/10'
-                        : 'border-gray-600 hover:border-primary-500 hover:bg-white/5'
-                    }`}
+                    className="relative"
                     whileHover={{ scale: 1.02 }}
                   >
+                    <div
+                      {...getRootProps()}
+                      className={`border-2 border-dashed rounded-xl p-8 text-center cursor-pointer transition-all duration-300 ${
+                        isDragActive
+                          ? 'border-primary-400 bg-primary-500/10'
+                          : 'border-gray-600 hover:border-primary-500 hover:bg-white/5'
+                      }`}
+                    >
                     <input {...getInputProps()} />
                     <motion.div
                       className="w-12 h-12 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-xl flex items-center justify-center mx-auto mb-4"
@@ -220,6 +223,7 @@ const SongUploadModal: React.FC<SongUploadModalProps> = ({ isOpen, onClose, onSu
                     <p className="text-gray-400 text-sm">
                       MP3, WAV, FLAC, OGG (max 30MB)
                     </p>
+                    </div>
                   </motion.div>
                 ) : (
                   <motion.div
