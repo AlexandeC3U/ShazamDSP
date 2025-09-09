@@ -112,6 +112,8 @@ $$
 - Packed into 32-bit integers.
 - **Fan-out** parameter controls how many targets per anchor.
 
+![Anchor-target hashing](images/anchor.png)
+
 ### 4.2 Collision Analysis
 
 Let $R = 2^B$ possible hash values and $H$ hashes per song:
