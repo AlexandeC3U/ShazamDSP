@@ -1,0 +1,9 @@
+export { default as Header } from './Header';
+export { default as ParticleBackground } from './ParticleBackground';
+export { default as AudioRecognition } from './AudioRecognition';
+export { default as AudioVisualizer } from './AudioVisualizer';
+export { default as RecognitionResult } from './RecognitionResult';
+export { default as SongLibrary } from './SongLibrary';
+export { default as SongUploadModal } from './SongUploadModal';
+export { default as Statistics } from './Statistics';
+export { default as Footer } from './Footer';
